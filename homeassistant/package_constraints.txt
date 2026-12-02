@@ -30,7 +30,7 @@ cached-ipaddress==1.1.2
 certifi>=2021.5.30
 ciso8601==2.4.1
 cronsim==2.9
-cryptography==50.0.2
+cryptography==51.0.0
 dbus-fast==5.2.0
 file-read-backwards==2.0.0
 fnv-hash-fast==2.0.3
@@ -77,7 +77,7 @@ truststore==0.10.4
 typing-extensions>=4.16.0,<5.0
 ulid-transform==2.2.9
 urllib3>=2.0
-uv==0.13.9
+uv==0.13.12
 webrtc-models==0.3.0
 yarl==1.25.1
 zeroconf==0.154.0
@@ -284,7 +284,7 @@ srptools<2
 azure-kusto-data==4.5.1
 azure-kusto-ingest==4.5.1
 coloredlogs==15.0.1
-setuptools==84.0.0
+setuptools==84.1.0
 
 # Pin cffi to 2.0.0 to avoid version mismatch with the pre-baked _cffi_backend in the base image.
 # https://github.com/home-assistant/core/issues/175832
